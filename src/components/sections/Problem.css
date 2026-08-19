@@ -1,0 +1,107 @@
+.problem {
+  background: var(--color-gray-bg);
+}
+
+.problem__steps {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0;
+  margin-bottom: var(--space-16);
+}
+
+.problem__step {
+  display: flex;
+  align-items: center;
+  gap: var(--space-4);
+  background: var(--color-white);
+  padding: var(--space-4) var(--space-6);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-card);
+  width: 100%;
+  max-width: 400px;
+  position: relative;
+}
+
+.problem__step-icon {
+  width: 40px;
+  height: 40px;
+  border-radius: var(--radius-md);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  font-size: var(--font-size-lg);
+}
+
+.problem__step-icon--instagram { background: linear-gradient(45deg, #f09433, #e6683c, #dc2743, #cc2366, #bc1888); color: white; }
+.problem__step-icon--google { background: #4285F4; color: white; }
+.problem__step-icon--whatsapp { background: #25D366; color: white; }
+.problem__step-icon--compare { background: #F59E0B; color: white; }
+.problem__step-icon--build { background: #6B7280; color: white; }
+.problem__step-icon--book { background: #EF4444; color: white; }
+
+.problem__step-text {
+  font-size: var(--font-size-sm);
+  font-weight: var(--font-weight-medium);
+  color: var(--color-charcoal);
+}
+
+.problem__arrow {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: var(--space-2) 0;
+  color: var(--color-gray-light);
+  font-size: var(--font-size-xl);
+}
+
+.problem__solution {
+  text-align: center;
+  position: relative;
+}
+
+.problem__solution::before {
+  content: '';
+  display: block;
+  width: 80px;
+  height: 3px;
+  background: var(--color-primary);
+  border-radius: var(--radius-full);
+  margin: 0 auto var(--space-8);
+}
+
+.problem__solution-title {
+  font-size: var(--font-size-2xl);
+  font-weight: var(--font-weight-bold);
+  color: var(--color-primary);
+  margin-bottom: var(--space-4);
+}
+
+.problem__solution-card {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-3);
+  background: var(--color-primary);
+  color: var(--color-white);
+  padding: var(--space-5) var(--space-8);
+  border-radius: var(--radius-xl);
+  font-weight: var(--font-weight-semibold);
+  font-size: var(--font-size-md);
+  box-shadow: 0 8px 30px rgba(26, 115, 232, 0.3);
+}
+
+@media (min-width: 768px) {
+  .problem__step {
+    max-width: 420px;
+    padding: var(--space-5) var(--space-8);
+  }
+
+  .problem__step-text {
+    font-size: var(--font-size-base);
+  }
+
+  .problem__solution-title {
+    font-size: var(--font-size-3xl);
+  }
+}

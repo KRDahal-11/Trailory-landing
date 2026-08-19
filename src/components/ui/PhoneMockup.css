@@ -1,0 +1,57 @@
+.phone-mockup {
+  position: relative;
+  width: 280px;
+  flex-shrink: 0;
+}
+
+.phone-mockup__frame {
+  background: var(--color-navy);
+  border-radius: 36px;
+  padding: 12px;
+  box-shadow: 
+    0 20px 60px rgba(15, 27, 45, 0.2),
+    0 0 0 1px rgba(255, 255, 255, 0.1) inset;
+  position: relative;
+}
+
+.phone-mockup__notch {
+  position: absolute;
+  top: 12px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 120px;
+  height: 28px;
+  background: var(--color-navy);
+  border-radius: 0 0 16px 16px;
+  z-index: 10;
+}
+
+.phone-mockup__screen {
+  background: var(--color-white);
+  border-radius: 26px;
+  overflow: hidden;
+  aspect-ratio: 9 / 19.5;
+  position: relative;
+}
+
+.phone-mockup__label {
+  text-align: center;
+  margin-top: var(--space-6);
+  font-size: var(--font-size-sm);
+  font-weight: var(--font-weight-semibold);
+  color: var(--color-primary);
+  letter-spacing: var(--letter-spacing-wide);
+}
+
+.phone-mockup__sublabel {
+  text-align: center;
+  margin-top: var(--space-2);
+  font-size: var(--font-size-sm);
+  color: var(--color-gray);
+}
+
+@media (max-width: 768px) {
+  .phone-mockup {
+    width: 260px;
+  }
+}
